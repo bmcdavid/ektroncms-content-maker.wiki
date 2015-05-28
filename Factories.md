@@ -1,4 +1,5 @@
 The following factories are available for the content maker in the **WSOL.EktronCms.ContentMaker** namespace:
+
 1. **ContentFactory** - used to convert IContent and Ektron.Cms.ContentData objects
 2. **SettingsFactory** - used to get instances of SiteSettings and FolderSettings models that implement the **ISettings** interface.
 3. **NavigationFactory** - used to get navigation objects to create site menus. Uses INavigationResolver interfaces to perform actions such as set selected state, or toggle visibility based on CMS permission.
