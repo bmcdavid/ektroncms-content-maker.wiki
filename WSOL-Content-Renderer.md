@@ -8,7 +8,7 @@ Below is an example to display a single item
 <WSOL:Renderer ID="rDynamicContent" runat="server" />
 
 /// CS file
-rDynamicContent = this.GetDynamicContent();
+rDynamicContent.Item = this.GetDynamicContent();
 ```
 
 Example of multiple items
