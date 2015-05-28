@@ -1,5 +1,4 @@
-# WSOL IoC Container (Inversion of Control)
-
+# WSOL IoC Container
 ## Setup
 
 Install package via nuget. The package name is WSOL.IocContainer. The functionality under the hood uses DryIoc.
@@ -32,5 +31,6 @@ public class CustomMapping: IConfigureContainer
 The package contains a Locator class which resolves types to their mapping.
 
 ```
-var IService server = Locator.Get<IService>(); // will return a new Service() object.
+var IService server = WSOL.IocContainer.InitializationContext.Locator.Get<IService>(); 
+// will return a new Service() object.
 ```
